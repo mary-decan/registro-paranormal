@@ -1,56 +1,120 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css/style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Registro Paranormal</title>
-</head>
-<body>
-    <nav>
-        <img src="img/logo.png" alt="logo" width="30" height="24" class="d-inline-block align-text-top" >
-        <div class="Registro-Paranormal">Registro-Paranormal</div>
-        <ul>
-            <li><a href="inicio.html">Inicio</li>
-            <li><a href="criaturas.html">Criaturas</li>
-            <li><a href="sobrevivencia.html">Sobrevivencia</li>
-            <li><a href="contato.html">Contato</li>
-            
-        </ul>
+    <link rel="stylesheet" href="style.css/style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-danger" href="#"
+          >ARQUIVO DA ORDEM</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Criaturas</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Sobrevivência</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Contato</a></li>
+          </ul>
+        </div>
+      </div>
     </nav>
-    
-    <h2>Banco de Dados de Criaturas Paranormal</h2>
-    <p>Criaturas paranormais são seres descritos no folclore, cultura popular e relatos anedóticos como existências que operam fora das leis naturais da ciência, frequentemente associados a fenómenos sobrenaturais, mitos ou dimensões desconhecidas</p>
-    
-    <div class="card" style="width: 18rem;">
-        <img src="img/criatura1.jpg" class="card-img-top" alt="criatira1">
-        <div class="card-body">
-          <h5 class="card-title">Ghost</h5>
-          <p class="card-text">Nivel de ameaça:...</p>
-          <p class="card-text">Fantasma, na crença popular, é a alma ou espírito de uma pessoa falecida que pode aparecer para os vivos de maneira visível ou através de outras formas de manifestação. Descrições de aparições de fantasmas variam no modo como estes se manifestam. A tentativa deliberada de contactar o espírito de uma pessoa morta é conhecida como necromancia, ou séance no espiritismo.</p>
-          <a href="#" class="btn btn-primary">Ver Detalhes</a>
+
+    <header class="hero-section text-center">
+      <div class="container">
+        <h1 class="display-3 fw-bold text-danger">
+          Banco de Dados de Criaturas Paranormais
+        </h1>
+        <p class="lead text-light">
+          Sistema de catalogação de entidades e anomalias da Ordem da Verdade.
+        </p>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <h2
+        class="mb-4 text-uppercase border-bottom border-danger d-inline-block"
+      >
+        Criaturas Registradas
+      </h2>
+
+      <div class="row g-4 mt-2">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Zumbi de Sangue</h5>
+              <p class="card-text text-muted">
+                Ameaça: <span class="text-warning">Média</span>
+              </p>
+              <p class="card-text">
+                Uma casca humana preenchida pelo Elemento Sangue. Extremamente
+                agressivo e irracional.
+              </p>
+              <a href="#" class="btn btn-paranormal w-100">Ver Detalhes</a>
+            </div>
+          </div>
         </div>
 
-        <div class="card" style="width: 18rem;">
-            <img src="img/criatura2.jpg" class="card-img-top" alt="criatira2">
+        <div class="col-md-4">
+          <div class="card h-100">
             <div class="card-body">
-              <h5 class="card-title">...</h5>
-              <p class="card-text">Nivel de ameaça:...</p>
-              <p class="card-text">Fantasma, na crença popular, é a alma ou espírito de uma pessoa falecida que pode aparecer para os vivos de maneira visível ou através de outras formas de manifestação. Descrições de aparições de fantasmas variam no modo como estes se manifestam. A tentativa deliberada de contactar o espírito de uma pessoa morta é conhecida como necromancia, ou séance no espiritismo.</p>
-              <a href="#" class="btn btn-primary">Ver Detalhes</a>
+              <h5 class="card-title">Vulto</h5>
+              <p class="card-text text-muted">
+                Ameaça: <span class="text-danger">Alta</span>
+              </p>
+              <p class="card-text">
+                Criatura de Morte que se alimenta da percepção temporal das suas
+                vítimas. Difícil de rastrear.
+              </p>
+              <a href="#" class="btn btn-paranormal w-100">Ver Detalhes</a>
             </div>
+          </div>
+        </div>
 
-            <div class="card" style="width: 18rem;">
-                <img src="img/criatura3.jpg" class="card-img-top" alt="criatira3">
-                <div class="card-body">
-                  <h5 class="card-title">...</h5>
-                  <p class="card-text">Nivel de ameaça:...</p>
-                  <p class="card-text">Fantasma, na crença popular, é a alma ou espírito de uma pessoa falecida que pode aparecer para os vivos de maneira visível ou através de outras formas de manifestação. Descrições de aparições de fantasmas variam no modo como estes se manifestam. A tentativa deliberada de contactar o espírito de uma pessoa morta é conhecida como necromancia, ou séance no espiritismo.</p>
-                  <a href="#" class="btn btn-primary">Ver Detalhes</a>
-                </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Perturbado de Energia</h5>
+              <p class="card-text text-muted">
+                Ameaça: <span class="text-info">Instável</span>
+              </p>
+              <p class="card-text">
+                Manifestações caóticas que alteram a realidade eletrônica e
+                física ao redor.
+              </p>
+              <a href="#" class="btn btn-paranormal w-100">Ver Detalhes</a>
+            </div>
+          </div>
+        </div>
       </div>
+    </main>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-</body>
+    <footer class="py-4 text-center text-secondary">
+      <div class="container">
+        <p class="mb-1">Ordem da Verdade &copy; 2026</p>
+        <small class="fst-italic"
+          >"Saber é poder, mas ignorar é sobreviver."</small
+        >
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
 </html>
